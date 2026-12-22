@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-12-11T06:36:13.039669325Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-22T07:31:57.606833415Z",
     "templateType": "trip_b",
     "propertyId": "48698f16-0b91-4da3-9795-46afc46a7676",
     "homepageId": "01a263a4-084d-7a02-b8ae-784878f8bd51"
@@ -3840,8 +3840,8 @@
                     "blockId": "1c27326e-0b0e-493c-ac37-6775019e896c"
                   },
                   {
-                    "id": "01a263cf-d020-757f-b7c1-69bdef0bb622",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a263a4-084d-7a02-b8ae-784878f8bd51/landing_logo/1796970892998-r3w8o17wf2.png",
+                    "id": "01a29ca9-fc19-7d2c-8d2b-e9df48c245ee",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a263a4-084d-7a02-b8ae-784878f8bd51/landing_logo/1797924715149-ku6cu6cub9.png",
                     "sortOrder": 2,
                     "description": "",
                     "isSelected": true,
@@ -3885,6 +3885,7 @@
                 },
                 {
                   "order": 3,
+                  "domain": "himongpoolvilla.kr",
                   "images": [
                     {
                       "id": "01a263cf-cfeb-7202-b7fb-15df2d5492a7",
@@ -3896,7 +3897,8 @@
                     }
                   ],
                   "blockId": "a3837202-dd52-4481-88dd-5ccd8c74f1d4",
-                  "propertyId": ""
+                  "propertyId": "926e998c-41e7-4b09-9375-2923b32eef78",
+                  "propertyName": "가평 하이몽 애견 키즈 풀빌라 펜션"
                 }
               ],
               "enabled": true
